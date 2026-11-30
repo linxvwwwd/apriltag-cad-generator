@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-11-30",
+  "family_source": {
+    "url": "https://github.com/AprilRobotics/apriltag/blob/master/tag36h11.c",
+    "git_blob_sha": "94acacaaa473d5b1bc530dee625eb7ea388f4928"
+  },
+  "render_source": {
+    "url": "https://github.com/AprilRobotics/apriltag/blob/master/apriltag.c",
+    "git_blob_sha": "6a90358f1ee195376a9249cc5888da938b0745ca"
+  },
+  "note": "Unmodified official tag36h11.c contains all 587 codewords, bit coordinates and geometry. Rendering follows apriltag_to_image. All resources are bundled for offline use."
+}
